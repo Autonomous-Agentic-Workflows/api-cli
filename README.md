@@ -1,3 +1,5 @@
+> Imported copy of [hostinger/api-cli](https://github.com/hostinger/api-cli) by hostinger, kept for reference.
+
 # Hostinger API CLI
 
 `hostinger` is the command line interface for the [Hostinger API](https://developers.hostinger.com).
